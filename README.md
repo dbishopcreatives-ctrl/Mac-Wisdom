@@ -20,7 +20,8 @@ The three portfolio cards are clearly labeled concept work, not client case stud
 - `styles.css`: responsive layout and visual design
 - `script.js`: mobile menu, inquiry form, dynamic year and configured social links
 - `config.js`: contact settings
-- `assets/`: supplied imagery and favicon
+- `assets/`: founder portrait, supplied BISHOP logo and favicon
 
 Fonts load from Google Fonts with system fallbacks. For fully self-hosted deployments, bundle the font files locally and adjust the stylesheet.
+
 
