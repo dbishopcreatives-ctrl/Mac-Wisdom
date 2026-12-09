@@ -12,7 +12,7 @@ The contact details in the brief were placeholders. Add the real values in `conf
 
 Until configured, social links stay hidden and the form explains that email setup is needed. The inquiry form uses the visitor's email app; connect a hosted form endpoint if you want server-side delivery without relying on that app.
 
-The three portfolio cards are clearly labeled concept work, not client case studies. Replace these with approved project imagery and real outcomes when available. The founder portrait and café image were supplied in the archive.
+The three portfolio cards are clearly labeled concept work, not client case studies. Replace these with approved project imagery and real outcomes when available. The founder portrait supplied by you is used in the hero and profile sections.
 
 ## Files
 
@@ -23,3 +23,4 @@ The three portfolio cards are clearly labeled concept work, not client case stud
 - `assets/`: supplied imagery and favicon
 
 Fonts load from Google Fonts with system fallbacks. For fully self-hosted deployments, bundle the font files locally and adjust the stylesheet.
+
