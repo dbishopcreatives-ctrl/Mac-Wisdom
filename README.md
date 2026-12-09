@@ -10,7 +10,7 @@ Contact details are stored in `config.js`. The page displays email, both WhatsAp
 - `whatsapp`: array of numbers with country codes
 - `linkedin`, `instagram`: full profile URLs
 
-The three portfolio cards are clearly labeled concept work, not client case studies. Replace these with approved project imagery and real outcomes when available. The founder portrait supplied by you is used in the hero and profile sections.
+The featured food promotion was supplied by Mac Wisdom; the other portfolio samples are concept work, not client case studies. Replace concept samples with approved project imagery and real outcomes when available. The founder portrait supplied by you is used in the hero and profile sections.
 
 ## Files
 
@@ -21,3 +21,4 @@ The three portfolio cards are clearly labeled concept work, not client case stud
 - `assets/`: founder portrait, supplied BISHOP logo and favicon
 
 Fonts load from Google Fonts with system fallbacks. For fully self-hosted deployments, bundle the font files locally and adjust the stylesheet.
+
