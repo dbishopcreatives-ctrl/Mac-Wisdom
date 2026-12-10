@@ -4,10 +4,11 @@ A responsive static website built from the supplied Google Stitches export and d
 
 ## Contact settings
 
-Contact details are stored in `config.js`. The page displays email, both WhatsApp numbers, LinkedIn and Instagram. The inquiry form opens the visitor's email app with a prepared message; connect a hosted form endpoint if you want server-side delivery.
+Contact details are stored in `config.js`. The page displays email, a WhatsApp line, a call line, LinkedIn and Instagram. The inquiry form opens the visitor's email app with a prepared message; connect a hosted form endpoint if you want server-side delivery.
 
 - `email`: professional inbox
 - `whatsapp`: array of numbers with country codes
+- `phone`: number with country code for the clickable call line
 - `linkedin`, `instagram`: full profile URLs
 
 The featured food promotional visuals were supplied by Mac Wisdom; the other portfolio samples are concept work, not client case studies. Replace concept samples with approved project imagery and real outcomes when available. The founder portrait supplied by you is used in the hero and profile sections.
@@ -18,8 +19,6 @@ The featured food promotional visuals were supplied by Mac Wisdom; the other por
 - `styles.css`: responsive layout and visual design
 - `script.js`: mobile menu, contact links, inquiry form and dynamic year
 - `config.js`: contact settings
-- `assets/`: founder portrait, supplied BISHOP logo and favicon
+- `assets/`: founder portrait, supplied BISHOP logo, favicon and portfolio artwork
 
 Fonts load from Google Fonts with system fallbacks. For fully self-hosted deployments, bundle the font files locally and adjust the stylesheet.
-
-

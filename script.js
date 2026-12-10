@@ -17,6 +17,7 @@
   const config = window.BISHOP_CONFIG || {};
   const phoneList = Array.isArray(config.whatsapp) ? config.whatsapp : config.whatsapp ? [config.whatsapp] : [];
   const makeWhatsAppUrl = phone => `https://wa.me/${phone.replace(/\D/g, '')}`;
+  const makePhoneUrl = phone => `tel:${phone.replace(/[^\d+]/g, '')}`;
   const social = document.querySelector('#social-links');
   const socialLinks = [
     ['Instagram', config.instagram],
@@ -47,6 +48,7 @@
   };
   if (config.email) addContactLink('Email', `mailto:${config.email}`, config.email);
   phoneList.forEach(phone => addContactLink('WhatsApp', makeWhatsAppUrl(phone), phone, true));
+  if (config.phone) addContactLink('Call', makePhoneUrl(config.phone), config.phone);
   if (config.linkedin) addContactLink('LinkedIn', config.linkedin, 'Mac Wisdom on LinkedIn', true);
   if (config.instagram) addContactLink('Instagram', config.instagram, '@dbishopcreatives', true);
 
