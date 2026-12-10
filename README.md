@@ -8,7 +8,7 @@ Contact details are stored in `config.js`. The page displays email, a WhatsApp l
 
 - `email`: professional inbox
 - `whatsapp`: array of numbers with country codes
-- `phone`: number with country code for the clickable call line
+- `phone`: array of numbers with country codes for the clickable call lines
 - `linkedin`, `instagram`: full profile URLs
 
 The featured food promotional visuals were supplied by Mac Wisdom; the other portfolio samples are concept work, not client case studies. Replace concept samples with approved project imagery and real outcomes when available. The founder portrait supplied by you is used in the hero and profile sections.
@@ -22,3 +22,4 @@ The featured food promotional visuals were supplied by Mac Wisdom; the other por
 - `assets/`: founder portrait, supplied BISHOP logo, favicon and portfolio artwork
 
 Fonts load from Google Fonts with system fallbacks. For fully self-hosted deployments, bundle the font files locally and adjust the stylesheet.
+
